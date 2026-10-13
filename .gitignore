@@ -1,61 +1,3 @@
-# Data and generated artifacts
-data/
-*.csv
-*.json
-!source-manifest.json
-!evidence/*.json
-*.jsonl
-*.parquet
-*.ndjson
-*.db
-*.sqlite
-*.sqlite3
-*.dump
-*.backup
-*.sql.gz
-backups/
-dumps/
-
-# Secrets and local configuration
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-*.token
-secrets/
-
-# Python environments and caches
-.venv/
-venv/
-env/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.cache/
-.coverage
-htmlcov/
-
-# Local tooling and editor files
-.vscode/
-.idea/
-*.log
-.DS_Store
-Thumbs.db
-
-# Historical checkpoint and generated submission files
-/archive/
-/C1/
-/dist/
-/submission/
-*.zip
-
-# Local assignment handout; the solution reports remain versioned
-/DBS2_Z1_zadanie_pre_studentov (1).pdf
-
-# C2 workspace exclusions
 # Supplied course inputs; obtain these separately from the instructor.
 /dbs2-c2-geo-v1/
 /dbs2-qgis-server-v1/
@@ -103,6 +45,3 @@ Desktop.ini
 *.bak
 *.swp
 *~
-
-# Required C2 verification evidence overrides the generic JSON exclusion.
-!/C2/vysledky/*.json
