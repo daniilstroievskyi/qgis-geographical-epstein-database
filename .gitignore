@@ -54,3 +54,55 @@ Thumbs.db
 
 # Local assignment handout; the solution reports remain versioned
 /DBS2_Z1_zadanie_pre_studentov (1).pdf
+
+# C2 workspace exclusions
+# Supplied course inputs; obtain these separately from the instructor.
+/dbs2-c2-geo-v1/
+/dbs2-qgis-server-v1/
+/DBS2_Cvicenie_02_TODO.pdf
+
+# Local credentials; keep password-free templates.
+.env
+.env.*
+!.env.example
+!.env.*.example
+.pgpass
+pgpass.conf
+pg_service.desktop.conf
+qgis-auth.db
+
+# Python environments and caches.
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Database backups and exported Docker images.
+*.dump
+*.backup
+*.tar
+*.tar.gz
+
+# QGIS backups; keep the actual submission project.
+*.qgs~
+*.qgz~
+/C2/*.qgd
+
+# Editor, operating-system, and temporary files.
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Required C2 verification evidence overrides the generic JSON exclusion.
+!/C2/vysledky/*.json

@@ -1,0 +1,2 @@
+# Canonical SHA-256 inputs must retain LF endings on Windows checkouts.
+C2/vysledky/*-hash-input-lf.txt text eol=lf

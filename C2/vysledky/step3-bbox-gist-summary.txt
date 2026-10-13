@@ -1,0 +1,48 @@
+C2 Step 3 - Bbox, exact test, and GiST summary
+
+A. Four control points
+======================
+POINT(-74.5 39.5): bbox = true, exact including boundary = true
+POINT(-72.5 41.5): bbox = true, exact including boundary = false
+POINT(-73.5 40.5): bbox = true, exact including boundary = true
+POINT(-80 35):      bbox = false, exact including boundary = false
+
+The third point is on the polygon boundary and is included by ST_Covers.
+The second point is inside the polygon bounding rectangle but outside the triangular polygon.
+
+B. Bbox versus exact S0
+========================
+N_bbox: 82
+N_exact: 53
+Rejected candidates: 29
+Rejected fraction: 0.35365853658536585366
+
+The && operator compares bounding boxes and can produce false-positive candidates.
+ST_Covers performs the exact topological test and includes boundary points.
+
+C. GiST experiment
+==================
+Index definition:
+CREATE INDEX geo_locations_geom_gist_idx ON geo.locations USING gist (geom)
+
+Pre-GiST S0 count: 53
+Post-GiST S0 count: 53
+Pre/post location_id sets: identical
+Pre-GiST hash-input: 53 lines, 311 bytes
+Post-GiST hash-input: 53 lines, 311 bytes
+Pre-GiST SHA-256:
+0e899c650204e92ae0979243427b76404611ceecf5279df1a1f01e221c3a367c
+Post-GiST SHA-256:
+0e899c650204e92ae0979243427b76404611ceecf5279df1a1f01e221c3a367c
+
+The index changes the available access method, not the logical result. A sequential scan is acceptable for this small dataset; index usage is not required.
+
+Hash note
+=========
+Hash only the unaligned canonical lines, not the psql table formatting:
+2:12
+2:27
+2:44
+...
+3:556
+Each line ends with LF. The exact full input is produced by bbox-gist.sql in the pre_gist_hash_input and post_gist_hash_input sections.

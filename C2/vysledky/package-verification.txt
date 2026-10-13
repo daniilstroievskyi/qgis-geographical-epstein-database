@@ -1,0 +1,91 @@
+OK: 7 package files match SHA256SUMS
+
+Restored database audit: all source data match the supplied dump. Eight table hashes match the manifest directly. meta.dataset_sources reproduces its expected hash when its six unchanged rows use the manifest row order rather than this database C-collation order. All 12 FK definitions/validation states and geometry checks pass. No source rows were changed.
+
+{
+  "tables": {
+    "meta.dataset_sources": {
+      "rows": 6,
+      "expected_rows": 6,
+      "sha256": "52f9b13fffa9010c710cd65726daea60cd6177ed22f004263855a6eb7bbc0d09",
+      "expected_sha256": "e58326519c256f4a5d18a33999fc4c7afd9252766c47c2ca59473eb4d125f940",
+      "matches": false,
+      "c_collation_sha256": "52f9b13fffa9010c710cd65726daea60cd6177ed22f004263855a6eb7bbc0d09",
+      "c_collation_matches": false,
+      "manifest_row_order": [
+        "DataSet10",
+        "DataSet11",
+        "DataSet4",
+        "DataSet8",
+        "internet_archive",
+        "USAvJE"
+      ],
+      "content_matches_with_manifest_row_order": true
+    },
+    "meta.documents": {
+      "rows": 1019,
+      "expected_rows": 1019,
+      "sha256": "7bce79f70882e15d2678d8c7bdda43262c061356432f7d0fa4fda4d08c07d86f",
+      "expected_sha256": "7bce79f70882e15d2678d8c7bdda43262c061356432f7d0fa4fda4d08c07d86f",
+      "matches": true
+    },
+    "graph.persons": {
+      "rows": 0,
+      "expected_rows": 0,
+      "sha256": "360185b3daf4485a466c37855d39cb280f6e3f46d519c92a80217aba76c7bf2f",
+      "expected_sha256": "360185b3daf4485a466c37855d39cb280f6e3f46d519c92a80217aba76c7bf2f",
+      "matches": true
+    },
+    "graph.kg_entities": {
+      "rows": 0,
+      "expected_rows": 0,
+      "sha256": "a5776e7d929b5beb005c7129a7789eb5978ba210d7421e8a398efed0feec3636",
+      "expected_sha256": "a5776e7d929b5beb005c7129a7789eb5978ba210d7421e8a398efed0feec3636",
+      "matches": true
+    },
+    "graph.derived_events": {
+      "rows": 2031,
+      "expected_rows": 2031,
+      "sha256": "f613ce3d0db44edbe54a1198cb64c587fa912103acf2052e0fa3b3c1f06e4071",
+      "expected_sha256": "f613ce3d0db44edbe54a1198cb64c587fa912103acf2052e0fa3b3c1f06e4071",
+      "matches": true
+    },
+    "records.financial_transactions": {
+      "rows": 6791,
+      "expected_rows": 6791,
+      "sha256": "71a33d5b0de5aa39c60e9fceea101331c9f6d30799647c965868f3fd34788e2a",
+      "expected_sha256": "71a33d5b0de5aa39c60e9fceea101331c9f6d30799647c965868f3fd34788e2a",
+      "matches": true
+    },
+    "records.investigative_records": {
+      "rows": 27,
+      "expected_rows": 27,
+      "sha256": "027b265ab73c5c0c77637156329a9c66031575b020ce5902b22757c9933b54a2",
+      "expected_sha256": "027b265ab73c5c0c77637156329a9c66031575b020ce5902b22757c9933b54a2",
+      "matches": true
+    },
+    "geo.locations": {
+      "rows": 551,
+      "expected_rows": 551,
+      "sha256": "6ad9488f5f7383f50078d2a1414a5f7040fcb8c3d5bd3bae7fc84d5fc835f77e",
+      "expected_sha256": "6ad9488f5f7383f50078d2a1414a5f7040fcb8c3d5bd3bae7fc84d5fc835f77e",
+      "matches": true
+    },
+    "geo.entity_locations": {
+      "rows": 8849,
+      "expected_rows": 8849,
+      "sha256": "c04cf2c3768a49110d00efd386f8c8885917ba12ea3243dc059f71578eca23a7",
+      "expected_sha256": "c04cf2c3768a49110d00efd386f8c8885917ba12ea3243dc059f71578eca23a7",
+      "matches": true
+    }
+  },
+  "metadata_dump_comparison": "Original supplied data.dump rows equal the current database rows.",
+  "foreign_keys": 12,
+  "geometry": {
+    "rows": 551,
+    "with_geom": 537,
+    "unknown_confidence": 14,
+    "invalid": 0
+  },
+  "content_verified": true
+}
