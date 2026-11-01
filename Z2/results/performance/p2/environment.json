@@ -1,0 +1,57 @@
+{
+  "experiment": "p2",
+  "database": "dbs2_z2_v2",
+  "query_file": "performance-p2.sql",
+  "order": [
+    "index_absent",
+    "index_present"
+  ],
+  "warmups": 1,
+  "measured_runs": 10,
+  "baseline_indexes": [
+    "geo.entity_locations: entity_locations_event_idx",
+    "geo.entity_locations: entity_locations_financial_idx",
+    "geo.entity_locations: entity_locations_investigative_idx",
+    "geo.entity_locations: entity_locations_location_idx",
+    "geo.entity_locations: entity_locations_pkey",
+    "geo.entity_locations: entity_locations_source_document_idx",
+    "geo.locations: locations_normalized_location_name_source_layer_key",
+    "geo.locations: locations_pkey",
+    "z2.regions: regions_pkey"
+  ],
+  "keys_unchanged": [
+    "geo.entity_locations: entity_locations_event_id_fkey (f)",
+    "geo.entity_locations: entity_locations_financial_transaction_id_fkey (f)",
+    "geo.entity_locations: entity_locations_investigative_record_id_fkey (f)",
+    "geo.entity_locations: entity_locations_kg_entity_id_fkey (f)",
+    "geo.entity_locations: entity_locations_location_id_fkey (f)",
+    "geo.entity_locations: entity_locations_person_id_fkey (f)",
+    "geo.entity_locations: entity_locations_pkey (p)",
+    "geo.entity_locations: entity_locations_source_document_id_fkey (f)",
+    "geo.locations: locations_normalized_location_name_source_layer_key (u)",
+    "geo.locations: locations_pkey (p)",
+    "z2.regions: regions_pkey (p)",
+    "z2.regions: regions_source_id_fkey (f)"
+  ],
+  "index_ddl": "CREATE INDEX regions_geom_gist ON z2.regions USING gist (geom)",
+  "index_bytes": 8192,
+  "index_build_seconds_not_in_timings": 0.012103,
+  "index_left_in_database": false,
+  "server": "PostgreSQL 18.3 on x86_64-windows, compiled by msvc-19.44.35223, 64-bit",
+  "settings": {
+    "effective_cache_size": "524288 8kB",
+    "jit": "on",
+    "max_parallel_workers_per_gather": "2",
+    "random_page_cost": "4",
+    "shared_buffers": "16384 8kB",
+    "work_mem": "4096 kB"
+  },
+  "client": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logical_cpus": 24,
+    "ram_bytes": 16944848896,
+    "python": "3.13.7",
+    "psycopg": "3.3.6"
+  }
+}

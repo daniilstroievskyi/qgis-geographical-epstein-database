@@ -1,0 +1,2 @@
+currency,merchant_search_value,transaction_records,valid_amount_records,missing_amount_records,invalid_amount_records,negative_amount_records,zero_amount_records,positive_amount_records,amount_sum
+USD,fedex,6520,6519,1,0,8,6,6505,331062.67999999999950111462254653815762139856815338134765625

@@ -1,0 +1,39 @@
+Merge Left Join  (cost=258.00..259.81 rows=258 width=26) (actual time=3447.039..3452.721 rows=258.00 loops=1)
+  Merge Cond: (r.region_id = r_1.region_id)
+  Buffers: shared hit=29697
+  ->  Sort  (cost=92.91..93.56 rows=258 width=18) (actual time=0.127..0.161 rows=258.00 loops=1)
+        Sort Key: r.region_id
+        Sort Method: quicksort  Memory: 34kB
+        Buffers: shared hit=80
+        ->  Seq Scan on regions r  (cost=0.00..82.58 rows=258 width=18) (actual time=0.011..0.082 rows=258.00 loops=1)
+              Buffers: shared hit=80
+  ->  GroupAggregate  (cost=165.09..165.32 rows=13 width=16) (actual time=3446.908..3452.465 rows=34.00 loops=1)
+        Group Key: r_1.region_id
+        Buffers: shared hit=29617
+        ->  Sort  (cost=165.09..165.12 rows=13 width=32) (actual time=3446.877..3447.680 rows=7583.00 loops=1)
+              Sort Key: r_1.region_id, (ROW(CASE WHEN (el.event_id IS NOT NULL) THEN 'event'::text WHEN (el.financial_transaction_id IS NOT NULL) THEN 'financial_transaction'::text WHEN (el.investigative_record_id IS NOT NULL) THEN 'investigative_record'::text ELSE NULL::text END, COALESCE(el.event_id, el.financial_transaction_id, el.investigative_record_id)))
+              Sort Method: quicksort  Memory: 821kB
+              Buffers: shared hit=29617
+              ->  Nested Loop  (cost=0.43..164.85 rows=13 width=32) (actual time=15.082..3394.745 rows=7583.00 loops=1)
+                    Buffers: shared hit=29617
+                    ->  Nested Loop  (cost=0.14..120.35 rows=1 width=16) (actual time=15.055..3376.342 rows=419.00 loops=1)
+                          Buffers: shared hit=27449
+                          ->  Seq Scan on locations l  (cost=0.00..83.02 rows=2 width=40) (actual time=0.006..3.554 rows=476.00 loops=1)
+                                Filter: ((geom IS NOT NULL) AND (confidence IS NOT NULL) AND (confidence >= '0.8'::double precision) AND (("left"(geocode_status, 9) = 'resolved_'::text) OR (geocode_status = 'manual_override'::text)))
+                                Rows Removed by Filter: 75
+                                Buffers: shared hit=72
+                          ->  Index Scan using regions_geom_gist on regions r_1  (cost=0.14..18.66 rows=1 width=34318) (actual time=5.913..7.079 rows=0.88 loops=476)
+                                Index Cond: (geom ~ l.geom)
+                                Filter: st_covers(geom, l.geom)
+                                Rows Removed by Filter: 1
+                                Index Searches: 476
+                                Buffers: shared hit=27377
+                    ->  Index Scan using entity_locations_location_idx on entity_locations el  (cost=0.29..44.36 rows=13 width=32) (actual time=0.019..0.030 rows=18.10 loops=419)
+                          Index Cond: (location_id = l.location_id)
+                          Filter: ((event_id IS NOT NULL) OR (financial_transaction_id IS NOT NULL) OR (investigative_record_id IS NOT NULL))
+                          Index Searches: 419
+                          Buffers: shared hit=2168
+Planning:
+  Buffers: shared hit=12
+Planning Time: 0.790 ms
+Execution Time: 3453.983 ms

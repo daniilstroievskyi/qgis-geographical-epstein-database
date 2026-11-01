@@ -1,0 +1,43 @@
+{
+  "experiment": "p1",
+  "database": "dbs2",
+  "query_file": "performance-p1.sql",
+  "order": [
+    "index_absent",
+    "index_present"
+  ],
+  "warmups": 1,
+  "measured_runs": 10,
+  "baseline_indexes": [
+    "z1.financial_transactions: financial_transactions_input_file_id_source_row_key",
+    "z1.financial_transactions: financial_transactions_pkey"
+  ],
+  "keys_unchanged": [
+    "z1.financial_transactions: financial_transactions_document_id_fkey (f)",
+    "z1.financial_transactions: financial_transactions_input_file_id_fkey (f)",
+    "z1.financial_transactions: financial_transactions_input_file_id_source_row_key (u)",
+    "z1.financial_transactions: financial_transactions_loaded_by_run_fkey (f)",
+    "z1.financial_transactions: financial_transactions_pkey (p)"
+  ],
+  "index_ddl": "CREATE INDEX financial_currency_merchant_btree ON z1.financial_transactions USING btree (currency, search_value)",
+  "index_bytes": 1990656,
+  "index_build_seconds_not_in_timings": 0.136371,
+  "index_left_in_database": true,
+  "server": "PostgreSQL 18.3 (Debian 18.3-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+  "settings": {
+    "effective_cache_size": "524288 8kB",
+    "jit": "on",
+    "max_parallel_workers_per_gather": "2",
+    "random_page_cost": "4",
+    "shared_buffers": "16384 8kB",
+    "work_mem": "4096 kB"
+  },
+  "client": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logical_cpus": 24,
+    "ram_bytes": 16944848896,
+    "python": "3.13.7",
+    "psycopg": "3.3.6"
+  }
+}

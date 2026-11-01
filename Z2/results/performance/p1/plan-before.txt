@@ -1,0 +1,8 @@
+GroupAggregate  (cost=0.00..4487.76 rows=1 width=127) (actual time=19.270..19.271 rows=1.00 loops=1)
+  Buffers: shared hit=2951
+  ->  Seq Scan on financial_transactions t  (cost=0.00..4195.25 rows=6500 width=64) (actual time=0.746..16.763 rows=6520.00 loops=1)
+        Filter: ((currency = COALESCE(NULLIF(current_setting('z1.currency'::text, true), ''::text), 'USD'::text)) AND (search_value = COALESCE(NULLIF(current_setting('z1.merchant'::text, true), ''::text), 'fedex'::text)))
+        Rows Removed by Filter: 43250
+        Buffers: shared hit=2951
+Planning Time: 0.163 ms
+Execution Time: 19.315 ms

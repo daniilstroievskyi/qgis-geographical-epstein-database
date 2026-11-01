@@ -1,9 +1,0 @@
-{
-  "sql_count": 53,
-  "wfs_count": 53,
-  "duplicate_ids": 0,
-  "sql_sha256": "0e899c650204e92ae0979243427b76404611ceecf5279df1a1f01e221c3a367c",
-  "wfs_sha256": "0e899c650204e92ae0979243427b76404611ceecf5279df1a1f01e221c3a367c",
-  "same_ids_as_exercise_3": true,
-  "pagination": "All 53 SQL identities returned in one response; no missing pages."
-}

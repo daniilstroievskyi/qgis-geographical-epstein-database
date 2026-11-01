@@ -2,6 +2,11 @@
 /dbs2-c2-geo-v1/
 /dbs2-qgis-server-v1/
 /DBS2_Cvicenie_02_TODO.pdf
+/dbs2-z2-geo-v2/
+/dbs2-z2-geo-v2.zip
+/DBS2_Z2_zadanie_pre_studentov.pdf
+# Local copy of the separate Z1 repository (own .git, .env, data); not part of this repo.
+/Z1/
 
 # Local credentials; keep password-free templates.
 .env

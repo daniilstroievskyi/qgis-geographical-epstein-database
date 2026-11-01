@@ -1,0 +1,12 @@
+GroupAggregate  (cost=195.05..3601.06 rows=1 width=127) (actual time=3.683..3.684 rows=1.00 loops=1)
+  Buffers: shared hit=369
+  ->  Bitmap Heap Scan on financial_transactions t  (cost=195.05..3308.55 rows=6500 width=64) (actual time=0.147..0.833 rows=6520.00 loops=1)
+        Recheck Cond: ((currency = COALESCE(NULLIF(current_setting('z1.currency'::text, true), ''::text), 'USD'::text)) AND (search_value = COALESCE(NULLIF(current_setting('z1.merchant'::text, true), ''::text), 'fedex'::text)))
+        Heap Blocks: exact=361
+        Buffers: shared hit=369
+        ->  Bitmap Index Scan on financial_currency_merchant_btree  (cost=0.00..193.42 rows=6500 width=0) (actual time=0.111..0.112 rows=6520.00 loops=1)
+              Index Cond: ((currency = COALESCE(NULLIF(current_setting('z1.currency'::text, true), ''::text), 'USD'::text)) AND (search_value = COALESCE(NULLIF(current_setting('z1.merchant'::text, true), ''::text), 'fedex'::text)))
+              Index Searches: 1
+              Buffers: shared hit=8
+Planning Time: 0.126 ms
+Execution Time: 3.712 ms

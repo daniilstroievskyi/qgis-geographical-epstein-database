@@ -1,0 +1,17 @@
+variant,radius_km,source_object_type,distinct_object_count
+S0,25,all,5114
+S0,25,event,991
+S0,25,financial_transaction,4123
+S0,25,investigative_record,0
+S1,25,all,5108
+S1,25,event,991
+S1,25,financial_transaction,4117
+S1,25,investigative_record,0
+S0,100,all,5206
+S0,100,event,1005
+S0,100,financial_transaction,4201
+S0,100,investigative_record,0
+S1,100,all,5198
+S1,100,event,1005
+S1,100,financial_transaction,4193
+S1,100,investigative_record,0

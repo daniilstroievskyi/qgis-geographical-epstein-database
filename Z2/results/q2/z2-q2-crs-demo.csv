@@ -1,0 +1,2 @@
+region_id,source_srid,point_in_4326_degrees,set_srid_label,set_srid_keeps_degree_coordinates,transformed_srid,transformed_point_in_metres,wrong_area_degree_squared,correct_area_km2
+1159320319,4326,POINT(65.17783584231378 33.93282653800006),8857,POINT(65.17783584231378 33.93282653800006),8857,POINT(5737645.013769743 4221043.815756613),62.5916641661245,642181.1012660624

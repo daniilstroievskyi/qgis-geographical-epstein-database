@@ -1,0 +1,259 @@
+region_id,region_name,s1_objects
+1159320319,Afghanistan,0
+1159320323,Angola,0
+1159320325,Albania,0
+1159320327,Andorra,0
+1159320329,United Arab Emirates,0
+1159320331,Argentina,0
+1159320333,Armenia,0
+1159320335,Antarctica,0
+1159320345,Antigua and Barbuda,0
+1159320353,Ashmore and Cartier Islands,0
+1159320355,Australia,0
+1159320359,Coral Sea Islands,0
+1159320361,Heard Island and McDonald Islands,0
+1159320363,Australian Indian Ocean Territories,0
+1159320365,Norfolk Island,0
+1159320379,Austria,0
+1159320381,Azerbaijan,0
+1159320387,Burundi,0
+1159320389,Belgium,0
+1159320399,Benin,0
+1159320405,Burkina Faso,0
+1159320407,Bangladesh,0
+1159320409,Bulgaria,0
+1159320413,Bahrain,0
+1159320415,The Bahamas,0
+1159320417,Bosnia and Herzegovina,0
+1159320425,Bajo Nuevo Bank,0
+1159320427,Belarus,0
+1159320431,Belize,0
+1159320439,Bolivia,0
+1159320441,Brazil,8
+1159320449,Barbados,0
+1159320451,Brunei,0
+1159320453,Bhutan,0
+1159320461,Botswana,0
+1159320463,Central African Republic,0
+1159320467,Canada,50
+1159320471,People's Republic of China,0
+1159320473,Hong Kong,0
+1159320475,Macau,0
+1159320491,Switzerland,2
+1159320493,Chile,0
+1159320507,Ivory Coast,0
+1159320509,Cameroon,0
+1159320511,United Nations Buffer Zone in Cyprus,0
+1159320513,Democratic Republic of the Congo,1
+1159320515,Republic of the Congo,0
+1159320517,Colombia,0
+1159320521,Comoros,0
+1159320523,Cape Verde,0
+1159320525,Costa Rica,0
+1159320527,Cuba,0
+1159320529,Guantanamo Bay Naval Base,0
+1159320531,Turkish Republic of Northern Cyprus,0
+1159320533,Cyprus,0
+1159320535,Czech Republic,2
+1159320539,Germany,1
+1159320541,Djibouti,0
+1159320543,Dominica,0
+1159320547,Denmark,0
+1159320549,Faroe Islands,0
+1159320551,Greenland,0
+1159320563,Dominican Republic,1
+1159320565,Algeria,2
+1159320567,Ecuador,0
+1159320575,Egypt,0
+1159320581,Eritrea,0
+1159320587,Spain,2
+1159320615,Estonia,0
+1159320617,Ethiopia,0
+1159320621,Åland,0
+1159320623,Finland,0
+1159320625,Fiji,0
+1159320631,French Southern and Antarctic Lands,0
+1159320633,Saint Barthélemy,0
+1159320635,Clipperton Island,0
+1159320637,France,202
+1159320639,Saint Martin,0
+1159320641,New Caledonia,0
+1159320643,French Polynesia,0
+1159320647,Saint Pierre and Miquelon,0
+1159320649,Wallis and Futuna,0
+1159320691,Federated States of Micronesia,0
+1159320693,Gabon,0
+1159320703,Anguilla,0
+1159320705,Bermuda,1
+1159320707,Cayman Islands,0
+1159320709,Dhekelia Cantonment,0
+1159320711,Falkland Islands,0
+1159320713,United Kingdom,42
+1159320715,Guernsey,0
+1159320719,Gibraltar,0
+1159320721,Isle of Man,0
+1159320723,British Indian Ocean Territory,0
+1159320725,Jersey,0
+1159320727,Montserrat,0
+1159320729,Pitcairn Islands,0
+1159320731,South Georgia and the South Sandwich Islands,0
+1159320733,Saint Helena,0
+1159320737,Turks and Caicos Islands,0
+1159320739,British Virgin Islands,0
+1159320741,Akrotiri Sovereign Base Area,0
+1159320779,Georgia,0
+1159320793,Ghana,0
+1159320795,Guinea,0
+1159320797,The Gambia,0
+1159320799,Guinea-Bissau,0
+1159320801,Equatorial Guinea,0
+1159320811,Greece,0
+1159320813,Grenada,0
+1159320815,Guatemala,0
+1159320817,Guyana,0
+1159320827,Honduras,0
+1159320833,Croatia,0
+1159320839,Haiti,0
+1159320841,Hungary,0
+1159320845,Indonesia,0
+1159320847,India,0
+1159320877,Ireland,1
+1159320881,Iran,0
+1159320887,Iraq,0
+1159320895,Israel,0
+1159320899,Palestine,0
+1159320917,Iceland,0
+1159320919,Italy,2
+1159320931,Jamaica,0
+1159320935,Jordan,0
+1159320937,Japan,2
+1159320963,Siachen Glacier,0
+1159320965,Baikonur,0
+1159320967,Kazakhstan,0
+1159320971,Kenya,0
+1159320977,Kyrgyzstan,0
+1159320979,Cambodia,0
+1159320981,Kiribati,0
+1159320983,Saint Kitts and Nevis,0
+1159320985,South Korea,0
+1159321007,Kosovo,0
+1159321009,Kuwait,0
+1159321011,Laos,0
+1159321013,Lebanon,0
+1159321015,Liberia,0
+1159321017,Libya,0
+1159321019,Saint Lucia,0
+1159321021,Liechtenstein,0
+1159321025,Sri Lanka,0
+1159321027,Lesotho,0
+1159321029,Lithuania,1
+1159321031,Luxembourg,0
+1159321033,Latvia,0
+1159321035,Morocco,3
+1159321043,Monaco,1
+1159321045,Moldova,0
+1159321051,Madagascar,0
+1159321053,Maldives,0
+1159321055,Mexico,0
+1159321057,Marshall Islands,0
+1159321061,North Macedonia,0
+1159321063,Mali,1
+1159321065,Malta,0
+1159321067,Myanmar,0
+1159321069,Montenegro,0
+1159321071,Mongolia,0
+1159321073,Mozambique,0
+1159321075,Mauritania,0
+1159321079,Mauritius,0
+1159321081,Malawi,0
+1159321083,Malaysia,0
+1159321085,Namibia,0
+1159321087,Niger,0
+1159321089,Nigeria,0
+1159321091,Nicaragua,0
+1159321097,Aruba,0
+1159321099,Curaçao,0
+1159321101,Netherlands,2
+1159321103,Sint Maarten,0
+1159321109,Norway,5
+1159321121,Nepal,0
+1159321123,Nauru,0
+1159321129,Cook Islands,0
+1159321133,Niue,0
+1159321135,New Zealand,1
+1159321151,Oman,0
+1159321153,Pakistan,0
+1159321161,Panama,0
+1159321163,Peru,0
+1159321165,Wake Island,0
+1159321169,Philippines,0
+1159321171,Palau,0
+1159321173,Papua New Guinea,0
+1159321179,Poland,9
+1159321181,North Korea,0
+1159321187,Portugal,1
+1159321195,Paraguay,0
+1159321197,Qatar,1
+1159321199,Romania,0
+1159321201,Russia,3
+1159321219,Rwanda,0
+1159321223,Western Sahara,0
+1159321225,Saudi Arabia,1
+1159321227,Scarborough Shoal,0
+1159321229,Sudan,0
+1159321235,South Sudan,0
+1159321243,Senegal,0
+1159321245,Serranilla Bank,0
+1159321247,Singapore,1
+1159321249,Solomon Islands,0
+1159321251,Sierra Leone,0
+1159321253,El Salvador,0
+1159321255,San Marino,0
+1159321259,Somaliland,0
+1159321261,Somalia,0
+1159321267,Serbia,0
+1159321273,São Tomé and Príncipe,0
+1159321281,Suriname,0
+1159321283,Slovakia,0
+1159321285,Slovenia,0
+1159321287,Sweden,6
+1159321289,Eswatini,0
+1159321291,Seychelles,0
+1159321295,Syria,0
+1159321301,Chad,0
+1159321303,Togo,0
+1159321305,Thailand,1
+1159321307,Tajikistan,0
+1159321309,Turkmenistan,0
+1159321313,East Timor,0
+1159321319,Tonga,0
+1159321321,Trinidad and Tobago,0
+1159321327,Tunisia,0
+1159321331,Turkey,0
+1159321333,Tuvalu,0
+1159321335,Taiwan,0
+1159321337,Tanzania,0
+1159321343,Uganda,0
+1159321345,Ukraine,0
+1159321353,Uruguay,0
+1159321357,American Samoa,0
+1159321359,Guam,0
+1159321361,Northern Mariana Islands,0
+1159321363,Puerto Rico,56
+1159321367,United States Minor Outlying Islands,0
+1159321369,United States of America,6801
+1159321371,United States Virgin Islands,361
+1159321405,Uzbekistan,0
+1159321407,Vatican City,0
+1159321409,Saint Vincent and the Grenadines,0
+1159321411,Venezuela,0
+1159321417,Vietnam,0
+1159321421,Vanuatu,0
+1159321423,Samoa,0
+1159321425,Yemen,0
+1159321431,South Africa,9
+1159321439,Zambia,0
+1159321441,Zimbabwe,0
+1729632181,Brazilian Island,0
+1729635091,Bir Tawil,0
+1729635141,Southern Patagonian Ice Field,0

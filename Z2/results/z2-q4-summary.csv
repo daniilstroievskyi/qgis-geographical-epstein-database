@@ -1,0 +1,4 @@
+profile_variant,route_id,route_name,line_length_m,sample_count,valid_sample_count,nodata_sample_count,minimum_elevation_m,maximum_elevation_m,mean_elevation_m,total_ascent_m,total_descent_m,steepest_segment_start_m,steepest_segment_end_m,steepest_segment_start_elevation_m,steepest_segment_end_elevation_m,steepest_segment_direction,steepest_segment_slope_percent
+250m_bilinear,1,Saint Thomas teaching surface transect,9908.597999,41,41,0,0.000000,418.524443,168.581963,795.022620,784.737032,1250.000000,1500.000000,62.900033,202.550240,uphill,55.860083
+250m_nearest,1,Saint Thomas teaching surface transect,9908.597999,41,41,0,0.000000,420.335541,169.487743,787.534622,777.510354,1250.000000,1500.000000,58.563648,209.901566,uphill,60.535167
+1000m_nearest,1,Saint Thomas teaching surface transect,9908.597999,11,11,0,0.000000,420.335541,156.125544,505.584244,495.559976,1000.000000,2000.000000,0.000000,420.335541,uphill,42.033554

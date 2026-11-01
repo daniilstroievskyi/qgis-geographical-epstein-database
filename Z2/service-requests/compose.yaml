@@ -1,0 +1,29 @@
+# Z2 Q5: local QGIS Server for the dbs2_z2_v2 publication views.
+# Uses the course image dbs2/qgis-server:1.0 unchanged (QGIS Server 3.44.15,
+# Nginx, FastCGI). Only the mounted project and libpq service file differ
+# from the C2 setup. Stop the C2 server first (both use port 8080).
+#   docker compose --env-file .env up -d --no-build --pull never
+name: dbs2-z2-qgis
+
+services:
+  qgis:
+    image: dbs2/qgis-server:1.0
+    platform: linux/amd64
+    ports:
+      - "127.0.0.1:${HTTP_PORT:-8080}:80"
+    environment:
+      PGUSER: ${DB_USER:-postgres}
+      PGPASSWORD: ${DB_PASSWORD:-}
+      QGIS_SERVER_PROJECT_CACHE_STRATEGY: periodic
+      QGIS_SERVER_PROJECT_CACHE_CHECK_INTERVAL: "1000"
+    volumes:
+      # /ows/ always serves /projects/mapa.qgz (image nginx.conf).
+      - ./project:/projects:ro
+      - ./config/pg_service.conf:/config/pg_service.conf:ro
+      # Only needed to (re)build the project with build_project.py.
+      - ./build_project.py:/opt/z2/build_project.py:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    init: true
+    cpus: 2.0
+    mem_limit: 2g

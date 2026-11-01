@@ -1,0 +1,2 @@
+route_id,route_name,route_srid,route_length_m,tile_count,raster_srid,band_count,tile_width,tile_height,band1_nodata,band1_pixel_type,profile_tile_count,profile_mosaic_width,profile_mosaic_height,valid_pixel_count,mosaic_nodata,profile_min_elevation_m,profile_max_elevation_m
+1,Saint Thomas teaching surface transect,4326,9908.597998670053,144,4326,1,300,300,-9999,32BF,1,300,300,90000,-9999,0,472.69219970703125
