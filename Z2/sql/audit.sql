@@ -1,7 +1,7 @@
 -- Q1: import / data-quality checks. Run: psql -d dbs2_z2_v2 -f sql/audit.sql
 -- (assignment section 3, "Co este overit pri import").
 -- Checks 1-11 should return zero rows; any row is a problem to report.
--- Checks 12-16 are informational and return the values to compare or describe.
+-- Checks 12-17 are informational and return the values to compare or describe.
 -- Table checksums are checked by the package's own verify.py (run through
 -- scripts/package.py on Windows); check 13 repeats the manifest row counts in SQL.
 
