@@ -1,0 +1,5 @@
+[dbs2_c2]
+host=localhost
+port=5432
+dbname=dbs2_c2
+connect_timeout=10

@@ -1,0 +1,404 @@
+{
+  "bundle_version": "dbs2-c2-geo-v1",
+  "created_at_utc": "2026-09-28T08:40:09.837258+00:00",
+  "course_dataset": "dbs2-dataset-v1",
+  "source": {
+    "kind": "consistent read-only snapshot of the local course database",
+    "versions": {
+      "postgresql": "18.6 (Postgres.app)",
+      "postgis_library": "3.6.3",
+      "postgis_sql": "3.6.2 08d9b9f",
+      "pg_trgm": "1.6"
+    },
+    "expected_upstream_repository": "kabasshouse/epstein-data",
+    "expected_upstream_revision": "133ef9f0a539fafc270cde8fa8638dc38d89968d",
+    "upstream_revision_reverified_during_this_export": false
+  },
+  "tested_restore_versions": {
+    "postgresql": "18.6 (Postgres.app)",
+    "postgis_library": "3.6.3",
+    "postgis_sql": "3.6.3 3d12666",
+    "pg_trgm": "1.6"
+  },
+  "geocoding": {
+    "method": "automatic offline GeoNames-based geocoding",
+    "manual_semantic_review_complete": false,
+    "technical_geometry_checks_passed": true,
+    "confidence_is_calibrated_probability": false,
+    "status_counts": [
+      {
+        "geocode_status": "resolved_alias",
+        "rows": 98,
+        "with_geom": 98
+      },
+      {
+        "geocode_status": "resolved_country",
+        "rows": 14,
+        "with_geom": 14
+      },
+      {
+        "geocode_status": "resolved_exact",
+        "rows": 240,
+        "with_geom": 240
+      },
+      {
+        "geocode_status": "resolved_fallback",
+        "rows": 58,
+        "with_geom": 58
+      },
+      {
+        "geocode_status": "resolved_postal",
+        "rows": 8,
+        "with_geom": 8
+      },
+      {
+        "geocode_status": "resolved_region",
+        "rows": 33,
+        "with_geom": 33
+      },
+      {
+        "geocode_status": "resolved_route",
+        "rows": 83,
+        "with_geom": 83
+      },
+      {
+        "geocode_status": "resolved_route_partial",
+        "rows": 3,
+        "with_geom": 3
+      },
+      {
+        "geocode_status": "unresolved_noise",
+        "rows": 11,
+        "with_geom": 0
+      },
+      {
+        "geocode_status": "unresolved_place",
+        "rows": 3,
+        "with_geom": 0
+      }
+    ]
+  },
+  "geometry": {
+    "rows": 551,
+    "with_geom": 537,
+    "unknown_confidence": 14,
+    "invalid": 0
+  },
+  "tables": {
+    "meta.dataset_sources": {
+      "rows": 6,
+      "primary_key": "dataset_code",
+      "columns": [
+        "dataset_code",
+        "source_group",
+        "description",
+        "snapshot_version"
+      ],
+      "ordered_csv_sha256": "e58326519c256f4a5d18a33999fc4c7afd9252766c47c2ca59473eb4d125f940"
+    },
+    "meta.documents": {
+      "rows": 1019,
+      "primary_key": "document_id",
+      "columns": [
+        "document_id",
+        "file_key",
+        "dataset_code",
+        "full_text",
+        "document_type",
+        "doc_date_raw",
+        "doc_date",
+        "is_photo",
+        "has_handwriting",
+        "has_stamps",
+        "ocr_source",
+        "additional_notes",
+        "page_number_raw",
+        "document_number",
+        "char_count",
+        "created_at_raw",
+        "created_at",
+        "email_fields_raw",
+        "email_fields"
+      ],
+      "ordered_csv_sha256": "7bce79f70882e15d2678d8c7bdda43262c061356432f7d0fa4fda4d08c07d86f"
+    },
+    "graph.persons": {
+      "rows": 0,
+      "primary_key": "person_id",
+      "columns": [
+        "person_id",
+        "canonical_name",
+        "slug",
+        "category",
+        "aliases_raw",
+        "aliases",
+        "search_terms_raw",
+        "search_terms",
+        "sources_raw",
+        "sources",
+        "notes"
+      ],
+      "ordered_csv_sha256": "360185b3daf4485a466c37855d39cb280f6e3f46d519c92a80217aba76c7bf2f"
+    },
+    "graph.kg_entities": {
+      "rows": 0,
+      "primary_key": "kg_entity_id",
+      "columns": [
+        "kg_entity_id",
+        "name",
+        "entity_type",
+        "description",
+        "metadata_raw",
+        "metadata"
+      ],
+      "ordered_csv_sha256": "a5776e7d929b5beb005c7129a7789eb5978ba210d7421e8a398efed0feec3636"
+    },
+    "graph.derived_events": {
+      "rows": 2031,
+      "primary_key": "event_id",
+      "columns": [
+        "event_id",
+        "event_date_raw",
+        "event_date",
+        "event_end_date_raw",
+        "event_end_date",
+        "event_type",
+        "track",
+        "headline",
+        "location_raw",
+        "amount",
+        "currency",
+        "payer",
+        "payee",
+        "route_from",
+        "route_to",
+        "aircraft",
+        "time_of_day",
+        "confidence",
+        "narrative"
+      ],
+      "ordered_csv_sha256": "f613ce3d0db44edbe54a1198cb64c587fa912103acf2052e0fa3b3c1f06e4071"
+    },
+    "records.financial_transactions": {
+      "rows": 6791,
+      "primary_key": "financial_transaction_id",
+      "columns": [
+        "financial_transaction_id",
+        "document_id",
+        "raw_file_key",
+        "dataset_code",
+        "transaction_date_raw",
+        "transaction_date",
+        "amount",
+        "currency",
+        "merchant_name",
+        "merchant_raw",
+        "merchant_category",
+        "location",
+        "cardholder",
+        "description",
+        "card_type",
+        "account_digits",
+        "statement_date_raw",
+        "statement_date",
+        "flight_from",
+        "flight_to",
+        "flight_carrier",
+        "flight_departure_raw",
+        "flight_departure",
+        "flight_ticket",
+        "flight_passenger",
+        "source_page",
+        "extraction_model",
+        "extraction_confidence"
+      ],
+      "ordered_csv_sha256": "71a33d5b0de5aa39c60e9fceea101331c9f6d30799647c965868f3fd34788e2a"
+    },
+    "records.investigative_records": {
+      "rows": 27,
+      "primary_key": "investigative_record_id",
+      "columns": [
+        "investigative_record_id",
+        "document_id",
+        "raw_file_key",
+        "dataset_code",
+        "record_type",
+        "person_name",
+        "address",
+        "city",
+        "state",
+        "zip",
+        "phone_number",
+        "associated_person",
+        "date_start_raw",
+        "date_start",
+        "date_end_raw",
+        "date_end",
+        "item_number",
+        "item_description",
+        "location_found",
+        "case_number",
+        "agency",
+        "agent_name",
+        "vin",
+        "vehicle_year",
+        "vehicle_make",
+        "vehicle_model",
+        "vehicle_body",
+        "plate_number",
+        "plate_state",
+        "owner_name",
+        "purchase_price",
+        "source_page",
+        "extraction_model",
+        "extraction_confidence"
+      ],
+      "ordered_csv_sha256": "027b265ab73c5c0c77637156329a9c66031575b020ce5902b22757c9933b54a2"
+    },
+    "geo.locations": {
+      "rows": 551,
+      "primary_key": "location_id",
+      "columns": [
+        "location_id",
+        "location_name",
+        "normalized_location_name",
+        "source_layer",
+        "geocode_status",
+        "confidence",
+        "geom",
+        "bbox",
+        "metadata"
+      ],
+      "ordered_csv_sha256": "6ad9488f5f7383f50078d2a1414a5f7040fcb8c3d5bd3bae7fc84d5fc835f77e"
+    },
+    "geo.entity_locations": {
+      "rows": 8849,
+      "primary_key": "entity_location_id",
+      "columns": [
+        "entity_location_id",
+        "location_id",
+        "source_document_id",
+        "person_id",
+        "kg_entity_id",
+        "event_id",
+        "financial_transaction_id",
+        "investigative_record_id",
+        "relationship_type",
+        "confidence",
+        "source_document_count",
+        "note"
+      ],
+      "ordered_csv_sha256": "c04cf2c3768a49110d00efd386f8c8885917ba12ea3243dc059f71578eca23a7"
+    }
+  },
+  "foreign_keys": [
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_event_id_fkey",
+      "parent": "graph.derived_events",
+      "validated": true,
+      "definition": "FOREIGN KEY (event_id) REFERENCES graph.derived_events(event_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_financial_transaction_id_fkey",
+      "parent": "records.financial_transactions",
+      "validated": true,
+      "definition": "FOREIGN KEY (financial_transaction_id) REFERENCES records.financial_transactions(financial_transaction_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_investigative_record_id_fkey",
+      "parent": "records.investigative_records",
+      "validated": true,
+      "definition": "FOREIGN KEY (investigative_record_id) REFERENCES records.investigative_records(investigative_record_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_kg_entity_id_fkey",
+      "parent": "graph.kg_entities",
+      "validated": true,
+      "definition": "FOREIGN KEY (kg_entity_id) REFERENCES graph.kg_entities(kg_entity_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_location_id_fkey",
+      "parent": "geo.locations",
+      "validated": true,
+      "definition": "FOREIGN KEY (location_id) REFERENCES geo.locations(location_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_person_id_fkey",
+      "parent": "graph.persons",
+      "validated": true,
+      "definition": "FOREIGN KEY (person_id) REFERENCES graph.persons(person_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_source_document_id_fkey",
+      "parent": "meta.documents",
+      "validated": true,
+      "definition": "FOREIGN KEY (source_document_id) REFERENCES meta.documents(document_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "meta.documents",
+      "name": "documents_dataset_code_fkey",
+      "parent": "meta.dataset_sources",
+      "validated": true,
+      "definition": "FOREIGN KEY (dataset_code) REFERENCES meta.dataset_sources(dataset_code)"
+    },
+    {
+      "child": "records.financial_transactions",
+      "name": "financial_transactions_dataset_code_fkey",
+      "parent": "meta.dataset_sources",
+      "validated": true,
+      "definition": "FOREIGN KEY (dataset_code) REFERENCES meta.dataset_sources(dataset_code)"
+    },
+    {
+      "child": "records.financial_transactions",
+      "name": "financial_transactions_document_id_fkey",
+      "parent": "meta.documents",
+      "validated": true,
+      "definition": "FOREIGN KEY (document_id) REFERENCES meta.documents(document_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "records.investigative_records",
+      "name": "investigative_records_dataset_code_fkey",
+      "parent": "meta.dataset_sources",
+      "validated": true,
+      "definition": "FOREIGN KEY (dataset_code) REFERENCES meta.dataset_sources(dataset_code)"
+    },
+    {
+      "child": "records.investigative_records",
+      "name": "investigative_records_document_id_fkey",
+      "parent": "meta.documents",
+      "validated": true,
+      "definition": "FOREIGN KEY (document_id) REFERENCES meta.documents(document_id) ON DELETE CASCADE"
+    }
+  ],
+  "transformations": [
+    "All geo rows and their original IDs/values preserved; no synthetic rows inserted.",
+    "Parent rows selected by complete transitive FK closure; unrelated rows omitted.",
+    "geo.entity_locations.document_id renamed to source_document_id in package only.",
+    "CHECK constraints added for status, confidence, resolved geometry and one target entity.",
+    "geocode_status default changed to unresolved_place; existing row values unchanged.",
+    "Identity sequences set to selected max IDs; source sequence state not copied.",
+    "Source owners/ACLs/tablespaces omitted. Restore user owns the objects."
+  ],
+  "omitted_geo_indexes": [
+    {
+      "indexname": "locations_geom_gist_idx",
+      "definition": "CREATE INDEX locations_geom_gist_idx ON geo.locations USING gist (geom)"
+    },
+    {
+      "indexname": "locations_name_trgm_idx",
+      "definition": "CREATE INDEX locations_name_trgm_idx ON geo.locations USING gin (location_name gin_trgm_ops)"
+    }
+  ],
+  "ordered_table_hash_format": "SHA-256 of PostgreSQL CSV WITH HEADER, all columns, PK ASC; UTF8, UTC, ISO/YMD, extra_float_digits=3, intervalstyle=postgres, bytea_output=hex",
+  "contains_full_texts_of_selected_reference_documents": true,
+  "anonymized": false,
+  "qgis_server_included": false,
+  "performance_benchmark": false
+}

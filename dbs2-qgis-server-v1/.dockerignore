@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!nginx.conf
+!fastcgi-dbs2.conf
+!create_demo.py
+!check_server.py
+!configure_pg_service.py
+!entrypoint.sh

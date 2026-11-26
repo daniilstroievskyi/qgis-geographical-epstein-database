@@ -1,0 +1,53 @@
+{
+  "snapshot_version": "dbs2-z2-geo-v2",
+  "base_snapshot_version": "dbs2-c2-geo-v1",
+  "analysis_srid": 8857,
+  "profile_srid": 32620,
+  "region_table": "z2.regions",
+  "region_layer": "assets/regions.gpkg",
+  "region_layer_sha256": "19d4a357f46c65decd9eaa4ac102802a6092f9a29cb0e4c24c0aa4c12e965f84",
+  "anchor_location_id": 109,
+  "radius_m": [
+    25000,
+    100000
+  ],
+  "distance_use_spheroid": true,
+  "radius_boundary_inclusive": true,
+  "nearest_objects_count": 20,
+  "include_zero_distance": true,
+  "route_table": "z2.routes",
+  "route_id": 1,
+  "route_is_observed_travel": false,
+  "sample_interval_m": [
+    250,
+    1000
+  ],
+  "include_profile_start_and_end_once": true,
+  "dem_table": "z2.dem",
+  "dem_band": 1,
+  "dem_path": "assets/copernicus-glo30-n18-w065.tif",
+  "dem_sha256": "8da4eea0978113f2464d3eeb64905431f797558b8c056117ca447d3748b8e4c1",
+  "source_nodata": null,
+  "nodata": -9999,
+  "zero_height_is_valid": true,
+  "height_unit": "m",
+  "height_reference": "EGM2008 / EPSG:3855",
+  "raster_model": "DSM",
+  "strict_confidence": 0.8,
+  "population_confidence_column": "geo.locations.confidence",
+  "s0_status_rule": "resolved_* or manual_override; geom IS NOT NULL",
+  "s1_status_rule": "S0 and non-NULL location confidence >= strict_confidence",
+  "q1_denominator": "all parent objects in this geo snapshot, per source layer",
+  "q1_quantiles": "percentile_cont on non-NULL location confidence",
+  "nearest_object_rule": "minimum distance per (type,id), then smallest location_id",
+  "profile_mean": "arithmetic mean of valid sample heights",
+  "profile_gap_rule": "do not bridge missing heights when accumulating ascent/descent",
+  "result_csv": {
+    "encoding": "UTF-8",
+    "header": true,
+    "delimiter": ",",
+    "newline": "LF",
+    "decimal_separator": ".",
+    "null": ""
+  }
+}

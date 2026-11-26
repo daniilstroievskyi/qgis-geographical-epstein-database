@@ -1,0 +1,368 @@
+{
+  "bundle_version": "dbs2-z2-geo-v1",
+  "created_at_utc": "2026-10-12T17:52:30.106899+00:00",
+  "base_snapshot_version": "dbs2-c2-geo-v1",
+  "base_manifest_sha256": "9da67e8a3cbc35d07d8f5556ba5db078b37e1b23d1d3d08a73c17b222f62c2d5",
+  "original_c2_rows_unchanged": true,
+  "source_geocoding_is_semantically_verified": false,
+  "confidence_is_calibrated_probability": false,
+  "parameters_sha256": "8064534f06237b5287966319641ee73dff20f11851c706947d2e9cc1382cf097",
+  "source_assets": [
+    {
+      "id": "natural-earth-admin0",
+      "version": "5.1.1",
+      "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_countries.zip",
+      "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+      "license": "Public domain",
+      "notes": {
+        "boundary_policy": "cartographic de facto",
+        "id": "NE_ID"
+      }
+    },
+    {
+      "id": "copernicus-glo30",
+      "version": "AWS distribution, 2021 release",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N18_00_W065_00_DEM/Copernicus_DSM_COG_10_N18_00_W065_00_DEM.tif",
+      "sha256": "8da4eea0978113f2464d3eeb64905431f797558b8c056117ca447d3748b8e4c1",
+      "license": "Copernicus GLO-30 license",
+      "notes": {
+        "horizontal_srid": 4326,
+        "vertical_datum": "EGM2008 / EPSG:3855",
+        "height_unit": "m",
+        "model": "DSM",
+        "source_nodata": null,
+        "import_nodata": -9999,
+        "zero_is_valid": true
+      }
+    },
+    {
+      "id": "dbs2-transect",
+      "version": "v1",
+      "url": "urn:dbs2:teaching-transect:v1",
+      "sha256": "8ad15e540d05253598f27a5b8ff7710ece7c4a40f2f73e6be3e847210d281487",
+      "license": "CC0-1.0",
+      "notes": {
+        "author": "DBS2 teaching team",
+        "purpose": "teaching elevation transect",
+        "observed_travel": false
+      }
+    }
+  ],
+  "source_raster_metadata": {
+    "driverShortName": "GTiff",
+    "driverLongName": "GeoTIFF",
+    "size": [
+      3600,
+      3600
+    ],
+    "coordinateSystem": {
+      "wkt": "GEOGCRS[\"WGS 84\",\n    ENSEMBLE[\"World Geodetic System 1984 ensemble\",\n        MEMBER[\"World Geodetic System 1984 (Transit)\"],\n        MEMBER[\"World Geodetic System 1984 (G730)\"],\n        MEMBER[\"World Geodetic System 1984 (G873)\"],\n        MEMBER[\"World Geodetic System 1984 (G1150)\"],\n        MEMBER[\"World Geodetic System 1984 (G1674)\"],\n        MEMBER[\"World Geodetic System 1984 (G1762)\"],\n        MEMBER[\"World Geodetic System 1984 (G2139)\"],\n        MEMBER[\"World Geodetic System 1984 (G2296)\"],\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ENSEMBLEACCURACY[2.0]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    USAGE[\n        SCOPE[\"Horizontal component of 3D system.\"],\n        AREA[\"World.\"],\n        BBOX[-90,-180,90,180]],\n    ID[\"EPSG\",4326]]",
+      "dataAxisToSRSAxisMapping": [
+        2,
+        1
+      ]
+    },
+    "geoTransform": [
+      -65.00013888888888,
+      0.0002777777777778,
+      0.0,
+      19.000138888888888,
+      0.0,
+      -0.0002777777777778
+    ],
+    "metadata": {
+      "": {
+        "AREA_OR_POINT": "Point"
+      },
+      "IMAGE_STRUCTURE": {
+        "COMPRESSION": "DEFLATE",
+        "INTERLEAVE": "BAND",
+        "LAYOUT": "COG",
+        "PREDICTOR": "3"
+      }
+    },
+    "cornerCoordinates": {
+      "upperLeft": [
+        -65.0001389,
+        19.0001389
+      ],
+      "lowerLeft": [
+        -65.0001389,
+        18.0001389
+      ],
+      "lowerRight": [
+        -64.0001389,
+        18.0001389
+      ],
+      "upperRight": [
+        -64.0001389,
+        19.0001389
+      ],
+      "center": [
+        -64.5001389,
+        18.5001389
+      ]
+    },
+    "wgs84Extent": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -65.0001389,
+            19.0001389
+          ],
+          [
+            -65.0001389,
+            18.0001389
+          ],
+          [
+            -64.0001389,
+            18.0001389
+          ],
+          [
+            -64.0001389,
+            19.0001389
+          ],
+          [
+            -65.0001389,
+            19.0001389
+          ]
+        ]
+      ]
+    },
+    "bands": [
+      {
+        "band": 1,
+        "block": [
+          1024,
+          1024
+        ],
+        "type": "Float32",
+        "colorInterpretation": "Gray",
+        "overviews": [
+          {
+            "size": [
+              1800,
+              1800
+            ]
+          },
+          {
+            "size": [
+              900,
+              900
+            ]
+          },
+          {
+            "size": [
+              450,
+              450
+            ]
+          }
+        ],
+        "metadata": {}
+      }
+    ],
+    "stac": {
+      "proj:shape": [
+        3600,
+        3600
+      ],
+      "proj:wkt2": "GEOGCRS[\"WGS 84\",\n    ENSEMBLE[\"World Geodetic System 1984 ensemble\",\n        MEMBER[\"World Geodetic System 1984 (Transit)\"],\n        MEMBER[\"World Geodetic System 1984 (G730)\"],\n        MEMBER[\"World Geodetic System 1984 (G873)\"],\n        MEMBER[\"World Geodetic System 1984 (G1150)\"],\n        MEMBER[\"World Geodetic System 1984 (G1674)\"],\n        MEMBER[\"World Geodetic System 1984 (G1762)\"],\n        MEMBER[\"World Geodetic System 1984 (G2139)\"],\n        MEMBER[\"World Geodetic System 1984 (G2296)\"],\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ENSEMBLEACCURACY[2.0]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    USAGE[\n        SCOPE[\"Horizontal component of 3D system.\"],\n        AREA[\"World.\"],\n        BBOX[-90,-180,90,180]],\n    ID[\"EPSG\",4326]]",
+      "proj:epsg": 4326,
+      "proj:projjson": {
+        "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+        "type": "GeographicCRS",
+        "name": "WGS 84",
+        "datum_ensemble": {
+          "name": "World Geodetic System 1984 ensemble",
+          "members": [
+            {
+              "name": "World Geodetic System 1984 (Transit)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1166
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G730)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1152
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G873)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1153
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G1150)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1154
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G1674)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1155
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G1762)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1156
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G2139)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1309
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G2296)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1383
+              }
+            }
+          ],
+          "ellipsoid": {
+            "name": "WGS 84",
+            "semi_major_axis": 6378137,
+            "inverse_flattening": 298.257223563
+          },
+          "accuracy": "2.0",
+          "id": {
+            "authority": "EPSG",
+            "code": 6326
+          }
+        },
+        "coordinate_system": {
+          "subtype": "ellipsoidal",
+          "axis": [
+            {
+              "name": "Geodetic latitude",
+              "abbreviation": "Lat",
+              "direction": "north",
+              "unit": "degree"
+            },
+            {
+              "name": "Geodetic longitude",
+              "abbreviation": "Lon",
+              "direction": "east",
+              "unit": "degree"
+            }
+          ]
+        },
+        "scope": "Horizontal component of 3D system.",
+        "area": "World.",
+        "bbox": {
+          "south_latitude": -90,
+          "west_longitude": -180,
+          "north_latitude": 90,
+          "east_longitude": 180
+        },
+        "id": {
+          "authority": "EPSG",
+          "code": 4326
+        }
+      },
+      "proj:transform": [
+        -65.00013888888888,
+        0.0002777777777778,
+        0.0,
+        19.000138888888888,
+        0.0,
+        -0.0002777777777778
+      ],
+      "raster:bands": [
+        {
+          "data_type": "float32"
+        }
+      ],
+      "eo:bands": [
+        {
+          "name": "b1",
+          "description": "Gray"
+        }
+      ]
+    }
+  },
+  "checks": {
+    "regions": 258,
+    "repaired_regions": 1,
+    "invalid_regions": 0,
+    "routes": 1,
+    "invalid_routes": 0,
+    "raster_tiles": 144,
+    "invalid_tiles": 0,
+    "pixels": 12960000,
+    "unaligned_tiles": 0,
+    "unvalidated_z2_fks": 0
+  },
+  "additional_tables": {
+    "z2.layer_sources": {
+      "primary_key": "source_id",
+      "columns": [
+        "source_id",
+        "source_version",
+        "source_url",
+        "source_sha256",
+        "license_name",
+        "notes"
+      ],
+      "rows": 3,
+      "ordered_csv_sha256": "62f270f1d0f12517ffdd6d60e62b8191f465f6c93ce7964a9dbc4e12f39d618c"
+    },
+    "z2.regions": {
+      "primary_key": "region_id",
+      "columns": [
+        "region_id",
+        "region_name",
+        "region_code",
+        "source_id",
+        "geom_raw",
+        "geom",
+        "repair_method"
+      ],
+      "rows": 258,
+      "ordered_csv_sha256": "9d33b8a52f0a91583b14d2a522e8e6884c74dfd072fd54240ca039e2a060fcbf"
+    },
+    "z2.routes": {
+      "primary_key": "route_id",
+      "columns": [
+        "route_id",
+        "route_name",
+        "source_id",
+        "context_location_id",
+        "geom",
+        "is_observed_travel",
+        "metadata"
+      ],
+      "rows": 1,
+      "ordered_csv_sha256": "3a5177388a7b3aeaf61ef2ed423c4536745f02036afd5bd2ba5f94d143c1a716"
+    },
+    "z2.dem": {
+      "primary_key": "rid",
+      "columns": [
+        "rid",
+        "rast",
+        "filename"
+      ],
+      "rows": 144,
+      "ordered_csv_sha256": "36ff7c02b11faeae8037f2ef4d6416d6d0f63621c2366b8a0b6ad5ef0cac7486"
+    }
+  },
+  "tested_restore_versions": {
+    "postgresql": "18.6 (Postgres.app)",
+    "postgis": "3.6.3",
+    "postgis_raster": "3.6.3"
+  }
+}

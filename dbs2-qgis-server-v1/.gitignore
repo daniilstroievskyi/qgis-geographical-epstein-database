@@ -1,0 +1,8 @@
+.env
+projects/*
+!projects/.gitkeep
+data/*
+!data/.gitkeep
+results/
+*.tar
+*.tar.gz

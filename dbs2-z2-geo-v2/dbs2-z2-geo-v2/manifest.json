@@ -1,0 +1,587 @@
+{
+  "bundle_version": "dbs2-z2-geo-v2",
+  "created_at_utc": "2026-10-12T20:10:47.663183+00:00",
+  "base_snapshot_version": "dbs2-c2-geo-v1",
+  "base_manifest_sha256": "9da67e8a3cbc35d07d8f5556ba5db078b37e1b23d1d3d08a73c17b222f62c2d5",
+  "source_geocoding_is_semantically_verified": false,
+  "confidence_is_calibrated_probability": false,
+  "parameters_sha256": "ba968ec9b60e4cfc3fc5bd342a362bdf9eab3d39c42c89953703993527c94c32",
+  "source_assets": [
+    {
+      "id": "natural-earth-admin0",
+      "version": "5.1.1",
+      "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_countries.zip",
+      "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6",
+      "license": "Public domain",
+      "notes": {
+        "boundary_policy": "cartographic de facto",
+        "id": "NE_ID"
+      }
+    },
+    {
+      "id": "copernicus-glo30",
+      "version": "AWS distribution, 2021 release",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N18_00_W065_00_DEM/Copernicus_DSM_COG_10_N18_00_W065_00_DEM.tif",
+      "sha256": "8da4eea0978113f2464d3eeb64905431f797558b8c056117ca447d3748b8e4c1",
+      "license": "Copernicus GLO-30 license",
+      "notes": {
+        "horizontal_srid": 4326,
+        "vertical_datum": "EGM2008 / EPSG:3855",
+        "height_unit": "m",
+        "model": "DSM",
+        "source_nodata": null,
+        "import_nodata": -9999,
+        "zero_is_valid": true
+      }
+    },
+    {
+      "id": "dbs2-transect",
+      "version": "v1",
+      "url": "urn:dbs2:teaching-transect:v1",
+      "sha256": "8ad15e540d05253598f27a5b8ff7710ece7c4a40f2f73e6be3e847210d281487",
+      "license": "CC0-1.0",
+      "notes": {
+        "author": "DBS2 teaching team",
+        "purpose": "teaching elevation transect",
+        "observed_travel": false
+      }
+    }
+  ],
+  "source_raster_metadata": {
+    "driverShortName": "GTiff",
+    "driverLongName": "GeoTIFF",
+    "size": [
+      3600,
+      3600
+    ],
+    "coordinateSystem": {
+      "wkt": "GEOGCRS[\"WGS 84\",\n    ENSEMBLE[\"World Geodetic System 1984 ensemble\",\n        MEMBER[\"World Geodetic System 1984 (Transit)\"],\n        MEMBER[\"World Geodetic System 1984 (G730)\"],\n        MEMBER[\"World Geodetic System 1984 (G873)\"],\n        MEMBER[\"World Geodetic System 1984 (G1150)\"],\n        MEMBER[\"World Geodetic System 1984 (G1674)\"],\n        MEMBER[\"World Geodetic System 1984 (G1762)\"],\n        MEMBER[\"World Geodetic System 1984 (G2139)\"],\n        MEMBER[\"World Geodetic System 1984 (G2296)\"],\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ENSEMBLEACCURACY[2.0]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    USAGE[\n        SCOPE[\"Horizontal component of 3D system.\"],\n        AREA[\"World.\"],\n        BBOX[-90,-180,90,180]],\n    ID[\"EPSG\",4326]]",
+      "dataAxisToSRSAxisMapping": [
+        2,
+        1
+      ]
+    },
+    "geoTransform": [
+      -65.00013888888888,
+      0.0002777777777778,
+      0.0,
+      19.000138888888888,
+      0.0,
+      -0.0002777777777778
+    ],
+    "metadata": {
+      "": {
+        "AREA_OR_POINT": "Point"
+      },
+      "IMAGE_STRUCTURE": {
+        "COMPRESSION": "DEFLATE",
+        "INTERLEAVE": "BAND",
+        "LAYOUT": "COG",
+        "PREDICTOR": "3"
+      }
+    },
+    "cornerCoordinates": {
+      "upperLeft": [
+        -65.0001389,
+        19.0001389
+      ],
+      "lowerLeft": [
+        -65.0001389,
+        18.0001389
+      ],
+      "lowerRight": [
+        -64.0001389,
+        18.0001389
+      ],
+      "upperRight": [
+        -64.0001389,
+        19.0001389
+      ],
+      "center": [
+        -64.5001389,
+        18.5001389
+      ]
+    },
+    "wgs84Extent": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -65.0001389,
+            19.0001389
+          ],
+          [
+            -65.0001389,
+            18.0001389
+          ],
+          [
+            -64.0001389,
+            18.0001389
+          ],
+          [
+            -64.0001389,
+            19.0001389
+          ],
+          [
+            -65.0001389,
+            19.0001389
+          ]
+        ]
+      ]
+    },
+    "bands": [
+      {
+        "band": 1,
+        "block": [
+          1024,
+          1024
+        ],
+        "type": "Float32",
+        "colorInterpretation": "Gray",
+        "overviews": [
+          {
+            "size": [
+              1800,
+              1800
+            ]
+          },
+          {
+            "size": [
+              900,
+              900
+            ]
+          },
+          {
+            "size": [
+              450,
+              450
+            ]
+          }
+        ],
+        "metadata": {}
+      }
+    ],
+    "stac": {
+      "proj:shape": [
+        3600,
+        3600
+      ],
+      "proj:wkt2": "GEOGCRS[\"WGS 84\",\n    ENSEMBLE[\"World Geodetic System 1984 ensemble\",\n        MEMBER[\"World Geodetic System 1984 (Transit)\"],\n        MEMBER[\"World Geodetic System 1984 (G730)\"],\n        MEMBER[\"World Geodetic System 1984 (G873)\"],\n        MEMBER[\"World Geodetic System 1984 (G1150)\"],\n        MEMBER[\"World Geodetic System 1984 (G1674)\"],\n        MEMBER[\"World Geodetic System 1984 (G1762)\"],\n        MEMBER[\"World Geodetic System 1984 (G2139)\"],\n        MEMBER[\"World Geodetic System 1984 (G2296)\"],\n        ELLIPSOID[\"WGS 84\",6378137,298.257223563,\n            LENGTHUNIT[\"metre\",1]],\n        ENSEMBLEACCURACY[2.0]],\n    PRIMEM[\"Greenwich\",0,\n        ANGLEUNIT[\"degree\",0.0174532925199433]],\n    CS[ellipsoidal,2],\n        AXIS[\"geodetic latitude (Lat)\",north,\n            ORDER[1],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n        AXIS[\"geodetic longitude (Lon)\",east,\n            ORDER[2],\n            ANGLEUNIT[\"degree\",0.0174532925199433]],\n    USAGE[\n        SCOPE[\"Horizontal component of 3D system.\"],\n        AREA[\"World.\"],\n        BBOX[-90,-180,90,180]],\n    ID[\"EPSG\",4326]]",
+      "proj:epsg": 4326,
+      "proj:projjson": {
+        "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+        "type": "GeographicCRS",
+        "name": "WGS 84",
+        "datum_ensemble": {
+          "name": "World Geodetic System 1984 ensemble",
+          "members": [
+            {
+              "name": "World Geodetic System 1984 (Transit)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1166
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G730)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1152
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G873)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1153
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G1150)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1154
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G1674)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1155
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G1762)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1156
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G2139)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1309
+              }
+            },
+            {
+              "name": "World Geodetic System 1984 (G2296)",
+              "id": {
+                "authority": "EPSG",
+                "code": 1383
+              }
+            }
+          ],
+          "ellipsoid": {
+            "name": "WGS 84",
+            "semi_major_axis": 6378137,
+            "inverse_flattening": 298.257223563
+          },
+          "accuracy": "2.0",
+          "id": {
+            "authority": "EPSG",
+            "code": 6326
+          }
+        },
+        "coordinate_system": {
+          "subtype": "ellipsoidal",
+          "axis": [
+            {
+              "name": "Geodetic latitude",
+              "abbreviation": "Lat",
+              "direction": "north",
+              "unit": "degree"
+            },
+            {
+              "name": "Geodetic longitude",
+              "abbreviation": "Lon",
+              "direction": "east",
+              "unit": "degree"
+            }
+          ]
+        },
+        "scope": "Horizontal component of 3D system.",
+        "area": "World.",
+        "bbox": {
+          "south_latitude": -90,
+          "west_longitude": -180,
+          "north_latitude": 90,
+          "east_longitude": 180
+        },
+        "id": {
+          "authority": "EPSG",
+          "code": 4326
+        }
+      },
+      "proj:transform": [
+        -65.00013888888888,
+        0.0002777777777778,
+        0.0,
+        19.000138888888888,
+        0.0,
+        -0.0002777777777778
+      ],
+      "raster:bands": [
+        {
+          "data_type": "float32"
+        }
+      ],
+      "eo:bands": [
+        {
+          "name": "b1",
+          "description": "Gray"
+        }
+      ]
+    }
+  },
+  "checks": {
+    "regions": 258,
+    "repaired_regions": 1,
+    "invalid_regions": 0,
+    "routes": 1,
+    "invalid_routes": 0,
+    "raster_tiles": 144,
+    "invalid_tiles": 0,
+    "pixels": 12960000,
+    "unaligned_tiles": 0,
+    "unvalidated_z2_fks": 0
+  },
+  "additional_tables": {
+    "z2.layer_sources": {
+      "primary_key": "source_id",
+      "columns": [
+        "source_id",
+        "source_version",
+        "source_url",
+        "source_sha256",
+        "license_name",
+        "notes"
+      ],
+      "rows": 3,
+      "ordered_csv_sha256": "62f270f1d0f12517ffdd6d60e62b8191f465f6c93ce7964a9dbc4e12f39d618c"
+    },
+    "z2.regions": {
+      "primary_key": "region_id",
+      "columns": [
+        "region_id",
+        "region_name",
+        "region_code",
+        "source_id",
+        "geom_raw",
+        "geom",
+        "repair_method"
+      ],
+      "rows": 258,
+      "ordered_csv_sha256": "9d33b8a52f0a91583b14d2a522e8e6884c74dfd072fd54240ca039e2a060fcbf"
+    },
+    "z2.routes": {
+      "primary_key": "route_id",
+      "columns": [
+        "route_id",
+        "route_name",
+        "source_id",
+        "context_location_id",
+        "geom",
+        "is_observed_travel",
+        "metadata"
+      ],
+      "rows": 1,
+      "ordered_csv_sha256": "3a5177388a7b3aeaf61ef2ed423c4536745f02036afd5bd2ba5f94d143c1a716"
+    },
+    "z2.dem": {
+      "primary_key": "rid",
+      "columns": [
+        "rid",
+        "rast",
+        "filename"
+      ],
+      "rows": 144,
+      "ordered_csv_sha256": "36ff7c02b11faeae8037f2ef4d6416d6d0f63621c2366b8a0b6ad5ef0cac7486"
+    },
+    "graph.event_participants": {
+      "columns": [
+        "event_participant_id",
+        "event_id",
+        "person_name_raw",
+        "role"
+      ],
+      "primary_key": "event_participant_id",
+      "rows": 2801,
+      "ordered_csv_sha256": "91db2ebe457e26654355793abed2f3302d2eaa8a78ad5a12a4217980ccc5687a"
+    },
+    "graph.event_participant_person_map": {
+      "columns": [
+        "event_participant_id",
+        "person_id",
+        "match_method",
+        "match_confidence",
+        "is_primary",
+        "note"
+      ],
+      "primary_key": [
+        "event_participant_id",
+        "person_id"
+      ],
+      "rows": 2479,
+      "ordered_csv_sha256": "7898c64cf5704e25b74fded91bb5bca33397cb09c896699aecf2504dfcee9e23"
+    },
+    "graph.event_participant_resolution_candidates": {
+      "columns": [
+        "candidate_id",
+        "event_participant_id",
+        "person_id",
+        "match_method",
+        "similarity_score",
+        "candidate_rank",
+        "note"
+      ],
+      "primary_key": "candidate_id",
+      "rows": 136,
+      "ordered_csv_sha256": "b2b5b17aeced4e4b21d35e9be83291e6a22082ce7d3fee1f6c1a89875ae3cc54"
+    }
+  },
+  "tested_restore_versions": {
+    "postgresql": "18.6 (Postgres.app)",
+    "postgis": "3.6.3",
+    "postgis_raster": "3.6.3"
+  },
+  "previous_bundle_version": "dbs2-z2-geo-v1",
+  "previous_manifest_sha256": "326a7c5d086fcbcc4556772dfc57f7b08f98ab94fe0f885c1b104a90be8debb2",
+  "preserved_c2_tables": [
+    "meta.dataset_sources",
+    "meta.documents",
+    "graph.kg_entities",
+    "graph.derived_events",
+    "records.financial_transactions",
+    "records.investigative_records",
+    "geo.locations",
+    "geo.entity_locations"
+  ],
+  "expanded_base_tables": {
+    "graph.persons": {
+      "columns": [
+        "person_id",
+        "canonical_name",
+        "slug",
+        "category",
+        "aliases_raw",
+        "aliases",
+        "search_terms_raw",
+        "search_terms",
+        "sources_raw",
+        "sources",
+        "notes"
+      ],
+      "primary_key": "person_id",
+      "rows": 133,
+      "ordered_csv_sha256": "c9095e0b7ddf90298359c4804c2807b79fad51692ad1435ec3fd50e55556e898"
+    }
+  },
+  "people_checks": {
+    "persons": 133,
+    "participants": 2801,
+    "mapped_links": 2479,
+    "mapped_persons": 92,
+    "candidate_links": 136,
+    "candidate_persons": 69,
+    "unmapped_participants": 347,
+    "orphan_events": 0,
+    "orphan_maps": 0,
+    "orphan_candidates": 0,
+    "unused_persons": 0,
+    "invalid_match_confidence": 0,
+    "geo_person_links": 0
+  },
+  "people_source": {
+    "postgresql": "18.6 (Postgres.app)",
+    "captured_at_utc": "2026-10-12T20:10:46.827266",
+    "transaction_read_only": "on",
+    "kind": "consistent read-only local course database snapshot",
+    "event_contents_match_frozen_c2": true,
+    "upstream_revision_reverified": false,
+    "selection": "all participants of frozen events, all their maps and candidates, referenced persons only",
+    "candidates_are_resolved_matches": false,
+    "match_confidence_is_calibrated_probability": false
+  },
+  "core_foreign_keys": [
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_event_id_fkey",
+      "parent": "graph.derived_events",
+      "validated": true,
+      "definition": "FOREIGN KEY (event_id) REFERENCES graph.derived_events(event_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_financial_transaction_id_fkey",
+      "parent": "records.financial_transactions",
+      "validated": true,
+      "definition": "FOREIGN KEY (financial_transaction_id) REFERENCES records.financial_transactions(financial_transaction_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_investigative_record_id_fkey",
+      "parent": "records.investigative_records",
+      "validated": true,
+      "definition": "FOREIGN KEY (investigative_record_id) REFERENCES records.investigative_records(investigative_record_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_kg_entity_id_fkey",
+      "parent": "graph.kg_entities",
+      "validated": true,
+      "definition": "FOREIGN KEY (kg_entity_id) REFERENCES graph.kg_entities(kg_entity_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_location_id_fkey",
+      "parent": "geo.locations",
+      "validated": true,
+      "definition": "FOREIGN KEY (location_id) REFERENCES geo.locations(location_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_person_id_fkey",
+      "parent": "graph.persons",
+      "validated": true,
+      "definition": "FOREIGN KEY (person_id) REFERENCES graph.persons(person_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "geo.entity_locations",
+      "name": "entity_locations_source_document_id_fkey",
+      "parent": "meta.documents",
+      "validated": true,
+      "definition": "FOREIGN KEY (source_document_id) REFERENCES meta.documents(document_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "graph.event_participant_person_map",
+      "name": "event_participant_person_map_event_participant_id_fkey",
+      "parent": "graph.event_participants",
+      "validated": true,
+      "definition": "FOREIGN KEY (event_participant_id) REFERENCES graph.event_participants(event_participant_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "graph.event_participant_person_map",
+      "name": "event_participant_person_map_person_id_fkey",
+      "parent": "graph.persons",
+      "validated": true,
+      "definition": "FOREIGN KEY (person_id) REFERENCES graph.persons(person_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "graph.event_participant_resolution_candidates",
+      "name": "event_participant_resolution_candidat_event_participant_id_fkey",
+      "parent": "graph.event_participants",
+      "validated": true,
+      "definition": "FOREIGN KEY (event_participant_id) REFERENCES graph.event_participants(event_participant_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "graph.event_participant_resolution_candidates",
+      "name": "event_participant_resolution_candidates_person_id_fkey",
+      "parent": "graph.persons",
+      "validated": true,
+      "definition": "FOREIGN KEY (person_id) REFERENCES graph.persons(person_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "graph.event_participants",
+      "name": "event_participants_event_id_fkey",
+      "parent": "graph.derived_events",
+      "validated": true,
+      "definition": "FOREIGN KEY (event_id) REFERENCES graph.derived_events(event_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "meta.documents",
+      "name": "documents_dataset_code_fkey",
+      "parent": "meta.dataset_sources",
+      "validated": true,
+      "definition": "FOREIGN KEY (dataset_code) REFERENCES meta.dataset_sources(dataset_code)"
+    },
+    {
+      "child": "records.financial_transactions",
+      "name": "financial_transactions_dataset_code_fkey",
+      "parent": "meta.dataset_sources",
+      "validated": true,
+      "definition": "FOREIGN KEY (dataset_code) REFERENCES meta.dataset_sources(dataset_code)"
+    },
+    {
+      "child": "records.financial_transactions",
+      "name": "financial_transactions_document_id_fkey",
+      "parent": "meta.documents",
+      "validated": true,
+      "definition": "FOREIGN KEY (document_id) REFERENCES meta.documents(document_id) ON DELETE CASCADE"
+    },
+    {
+      "child": "records.investigative_records",
+      "name": "investigative_records_dataset_code_fkey",
+      "parent": "meta.dataset_sources",
+      "validated": true,
+      "definition": "FOREIGN KEY (dataset_code) REFERENCES meta.dataset_sources(dataset_code)"
+    },
+    {
+      "child": "records.investigative_records",
+      "name": "investigative_records_document_id_fkey",
+      "parent": "meta.documents",
+      "validated": true,
+      "definition": "FOREIGN KEY (document_id) REFERENCES meta.documents(document_id) ON DELETE CASCADE"
+    }
+  ]
+}

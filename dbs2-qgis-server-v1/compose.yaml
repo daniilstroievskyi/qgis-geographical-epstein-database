@@ -1,0 +1,24 @@
+name: dbs2-qgis
+
+services:
+  qgis:
+    image: dbs2/qgis-server:1.0
+    platform: linux/amd64
+    build:
+      context: .
+    ports:
+      - "127.0.0.1:${HTTP_PORT:-8080}:80"
+    environment:
+      PGUSER: ${DB_USER:-dbs2_c2}
+      PGPASSWORD: ${DB_PASSWORD:-}
+      QGIS_SERVER_PROJECT_CACHE_STRATEGY: periodic
+      QGIS_SERVER_PROJECT_CACHE_CHECK_INTERVAL: "1000"
+    volumes:
+      - ./projects:/projects:ro
+      - ./data:/data:ro
+      - ./config/pg_service.conf:/config/pg_service.conf:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    init: true
+    cpus: 2.0
+    mem_limit: 2g
